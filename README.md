@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="assets/readme-banner.svg"
+       alt="Financial Reporting Automation"
+       width="100%">
+</p>
+
 # Financial Reporting Automation
 
 **Excel VBA | Microsoft Power BI | Financial Analysis | Process Automation**
@@ -61,9 +67,15 @@ Aggregates expenditure by cost centre and expenditure category, compares actual 
 
 ## Power BI Management Dashboard
 
-The Power BI component transforms the financial reporting outputs into an interactive management reporting environment.
+The Power BI dashboard transforms financial expenditure data into interactive management information, supporting budget monitoring, expenditure analysis and evidence-based decision-making.
 
-It extends the Excel automation by presenting financial information in a visual and accessible format.
+Access the dashboard:
+
+View Interactive Power BI Dashboard
+
+Download Power BI Dashboard
+
+The dashboard is publicly accessible to anyone with the link, subject to Google Drive availability
 
 **Dashboard deliverable:**
 
